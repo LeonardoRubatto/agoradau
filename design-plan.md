@@ -14,7 +14,7 @@ L’ovale du logo Agora ouvre sur la peinture nocturne qui illustre « Ils ont v
 Swap test: il faudrait remplacer ensemble la forme héritée du logo, la prise de vue, le son réel du premier épisode et les documents de la rédaction.
 
 ## Signature
-Sur ordinateur, « À vous la parole » traverse l’ovale du tableau. Sur téléphone, le titre s’imprime au-dessus d’une reproduction bord à bord. Le titre de l’article devient le lien sous le tableau, comme dans une une imprimée.
+Sur ordinateur, « À vous la parole » traverse l’ovale du tableau, souligné par un filet décalé. La composition et son cartouche tiennent sous l’en-tête dans le premier écran. Sur téléphone, le titre s’imprime au-dessus d’une reproduction bord à bord. Le titre de l’article devient le lien sous le tableau, comme dans une une imprimée.
 
 ## Not this
 La première version alignait un slogan et une photo à deux colonnes. Pas de triptyque de cartes, de numbered-index décoratif ni de révélation de chaque titre. Crème conservé pour le journal par fidélité à l’identité.
