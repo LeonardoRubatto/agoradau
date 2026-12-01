@@ -373,6 +373,7 @@ body:has(dialog[open]) { overflow: hidden; }
   .masthead-menu nav { position: absolute; inset: 100% 0 auto; background: var(--paper); border-block: 1px solid var(--ink); padding: .4rem var(--gutter) 1rem; }
   .masthead-menu nav a { display: flex; align-items: center; min-height: 52px; border-bottom: 1px solid var(--rule); font: 700 2rem/1 var(--display); text-decoration: none; }
   .masthead-menu nav a:is(:hover, :focus-visible, [aria-current]) { color: var(--red-ink); text-decoration: underline; }
+  .ink-button::after { content: none; }
   .section-heading { align-items: start; }
   .life-home, .audio-hero, .asso-lead, .bureau, .article-mast { grid-template-columns: minmax(0, 1fr); }
   .life-home { gap: 1.25rem; }

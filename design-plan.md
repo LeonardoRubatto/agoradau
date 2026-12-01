@@ -10,11 +10,11 @@ Examined: captures du premier dessin aux deux tailles, trois essais typographiqu
 Chosen: A — un vrai enregistrement, un micro et la forme du logo permettent de comprendre le média immédiatement. Les trois accès répondent à des intentions distinctes.
 
 ## Concept
-L’ovale du logo Agora ouvre sur la peinture nocturne qui illustre « Ils ont volé la nuit ». Sur téléphone, le tableau déborde jusqu’aux bords de l’écran et le hero occupe la hauteur disponible. Trois commandes changent le plan. Un lien souligné donne accès à la rubrique correspondante.
+L’ovale du logo Agora ouvre sur la peinture nocturne qui illustre « Ils ont volé la nuit ». Sur téléphone, le tableau déborde jusqu’aux bords de l’écran. Un cartouche ancré au bord gauche porte le crédit du tableau et le lien vers l’article.
 Swap test: il faudrait remplacer ensemble la forme héritée du logo, la prise de vue, le son réel du premier épisode et les documents de la rédaction.
 
 ## Signature
-Dans le premier écran, le titre « À vous la parole » recouvre une partie du tableau. Les touches au bord du cadre font apparaître le tableau, la photo de soirée ou l’équipe dans la même ouverture.
+Sur ordinateur, « À vous la parole » traverse l’ovale du tableau. Sur téléphone, le titre s’imprime au-dessus d’une reproduction bord à bord. Le titre de l’article devient le lien sous le tableau, comme dans une une imprimée.
 
 ## Not this
 La première version alignait un slogan et une photo à deux colonnes. Pas de triptyque de cartes, de numbered-index décoratif ni de révélation de chaque titre. Crème conservé pour le journal par fidélité à l’identité.
@@ -37,7 +37,8 @@ Reference: reference/hugotoro-com | lesson: tenir une ouverture très typographi
 Reference: reference/insidy-com | lesson: travailler la rupture de surface et la taille des visuels selon le chapitre | fit: séparer lecture, écoute et participation | avoid: arches, lilas et diaporama automatique
 Reference: reference/mbsdesign-fr | lesson: aligner les départs des images et préserver le rapport des affiches | fit: coupes littérales des couvertures | avoid: densité marchande et commandes flottantes
 Reference: reference/helenelacombe-co | lesson: montrer les rubriques sous des intitulés courts à côté du signe de marque | fit: supprimer l’encadrement et le bouton générique de l’en-tête | avoid: menus mobiles cachés et page sans texte
-Reference: reference/thelighthouse-ae | lesson: la photographie bord à bord porte le titre sur mobile | fit: photo de soirée et titrage en pied d’image | avoid: maintenir le visuel au-delà du premier écran
+Reference: reference/thelighthouse-ae | lesson: le visuel reste le plus grand élément du premier écran mobile | fit: tableau de bord à bord | avoid: titre superposé et contrôle flottant
+Reference: reference/taylorhare-com | lesson: dissocier la composition mobile pour rendre la photo et le texte lisibles | fit: placer le titre sur le fond du journal avant le tableau | avoid: reprendre les marques d’angle du studio
 Reference: reference/isanaparis-com | lesson: la photographie signale un changement de sujet | fit: trois plans issus de la rédaction et de l’association | avoid: reproduire la navigation par affiches et son empilement mobile
 Reference: reference/uchronia-fr | lesson: associer le fond d’une présentation à l’image réellement affichée | fit: tons des couvertures et aplats proches des prises de vue du studio | avoid: écran d’attente et fonds flous au défilement
 
@@ -48,12 +49,11 @@ Archivo Black pour la voix du premier écran, Barlow Condensed pour l’édition
 Crème #F0EDE6 et encre #0A0A0A fournis. Rouge #FF3B30 pour les accents et la signalétique. Texte rouge dérivé à 28° OKLCH. La photo de soirée garde le bleu des néons. Une ombre locale donne le contraste au texte posé sur la photographie.
 
 ## Motion
-160ms et 240ms pour interactions, 360ms pour la galerie et 560ms pour l’ouverture ovale sur changement de plan. Révélation des images sous la ligne de flottaison en 480ms quand leur parent arrive. Easing cubic-bezier(.22, 1, .36, 1). Rotation des plans après 7 secondes, pause visible, arrêt au focus et sans rotation en mouvement réduit. La lecture audio reste déclenchée au clic.
+160ms et 240ms pour les interactions, 360ms pour la galerie. Le tableau d’ouverture est fixe. Révélation des images sous la ligne de flottaison en 480ms, instantanée en mouvement réduit. Easing cubic-bezier(.22, 1, .36, 1). La lecture audio reste déclenchée au clic.
 Grid: 4, 8, 12, 16, 20, 24, 32, 40, 48, 56, 64, 80, 96, 120.
 
 ## Items
 - architecture/csv-json-content-pipeline — contrat d’édition de type BDE adapté aux fichiers Markdown et à Jekyll.
-- gallery-carousel/shapes-slideshow — masque ovale sur ordinateur et coupe horizontale sur téléphone, image sortante immobile et commandes au clavier.
 - navigation/hover-grid — aperçu directionnel des sujets dans l’index détaillé du journal, au pointeur et au focus.
 - navigation/scroll-index — progression et section active dans les lectures longues, liens d’ancre natifs.
 - primitives/button-hover-styles — Hyperion conservé dans l’inversion du filet, typographie et fond adaptés au journal.
@@ -62,4 +62,4 @@ Grid: 4, 8, 12, 16, 20, 24, 32, 40, 48, 56, 64, 80, 96, 120.
 - example section-transitions — dévoilement des images sous le plateau, sans retard pour les ancres et le focus.
 - example text-over-image — contraste local sous le titrage. Sur téléphone, le titre s’imprime au pied de la photographie et la légende passe dans le flux.
 
-Le film d’Agora Dau alterne portrait de soirée sous les néons bleus, illustration d’un article et photo d’équipe. Le Sommaire mobile se déplie dans l’en-tête. Dans « Au programme », le titre accompagne la liste jusqu’à la fin de la section, puis s’efface avec elle.
+Le tableau ouvre la lecture. Les photographies d’Agora Dau accompagnent les sections sur le podcast et l’association. Le Sommaire mobile se déplie dans l’en-tête. Dans « Au programme », le titre accompagne la liste jusqu’à la fin de la section, puis s’efface avec elle.

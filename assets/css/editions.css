@@ -200,6 +200,8 @@
   .radio-frame { inset-inline-start: 24%; }
   .radio-mast { min-height: 23rem; }
   .radio-intro, .collectif-project, .journal-lead-inner, .letter-grid, .production-head .wrap, .production-grid, .charter-reading { grid-template-columns: minmax(0,1fr); }
+  .journal-lead-inner { row-gap: .75rem; }
+  .journal-lead p { max-width: 40ch; font-size: 1.05rem; }
   .radio-intro > a { justify-self: start; }
   .collectif-image picture { aspect-ratio: 1.55; }
   .programme summary { grid-template-columns: minmax(0,1fr) minmax(0,auto) .7rem; gap: .45rem; }

@@ -91,17 +91,19 @@
 
 
 
+
+
+
 <main id="contenu">
-  <section class="on-air" id="hero" aria-labelledby="intro-titre" data-stage>
+  <section class="on-air" id="hero" aria-labelledby="intro-titre">
     <div class="wrap stage">
       <div class="stage-intro">
-        <p class="station-name"><span aria-hidden="true"></span> <span class="station-brand">Agora Dau</span> <span class="station-separator">/</span> Média étudiant indépendant</p>
-        <h1 id="intro-titre"><span>À vous</span><span>la parole<span class="station-stop">.</span></span></h1>
+        <h1 id="intro-titre"><span>À vous</span> <span>la parole</span></h1>
         <p class="station-copy">Analyses, entretiens, micros‑trottoirs et débats. Les étudiants prennent le micro.</p>
       </div>
-      <div class="stage-media">
-        <div class="stage-oval">
-          <figure class="stage-shot stage-shot--journal" data-stage-scene="lire">
+      <figure class="stage-figure">
+        <div class="stage-media">
+          <div class="stage-oval">
             
 
 
@@ -112,51 +114,13 @@
 </picture>
 
 
-          </figure>
-          <figure class="stage-shot stage-shot--radio" data-stage-scene="ecouter" hidden>
-            
-
-
-
-<picture class="">
-  <source type="image/avif" sizes="(max-width: 760px) 100vw, (max-width: 1200px) 56vw, 730px" srcset="./assets/photos/soiree-bleue-480.avif 480w, ./assets/photos/soiree-bleue-800.avif 800w, ./assets/photos/soiree-bleue-1166.avif 1166w">
-  <img src="./assets/photos/soiree-bleue-800.webp" srcset="./assets/photos/soiree-bleue-480.webp 480w, ./assets/photos/soiree-bleue-800.webp 800w, ./assets/photos/soiree-bleue-1166.webp 1166w" sizes="(max-width: 760px) 100vw, (max-width: 1200px) 56vw, 730px" width="1166" height="874" alt="Trois membres d’Agora Dau sous les néons bleus d’une soirée" loading="lazy" decoding="async">
-</picture>
-
-
-          </figure>
-          <figure class="stage-shot stage-shot--asso" data-stage-scene="participer" hidden>
-            
-
-
-
-<picture class="">
-  <source type="image/avif" sizes="(max-width: 760px) 100vw, 730px" srcset="./assets/photos/sans-culottes-480.avif 480w, ./assets/photos/sans-culottes-800.avif 800w, ./assets/photos/sans-culottes-1440.avif 1440w">
-  <img src="./assets/photos/sans-culottes-800.webp" srcset="./assets/photos/sans-culottes-480.webp 480w, ./assets/photos/sans-culottes-800.webp 800w, ./assets/photos/sans-culottes-1440.webp 1440w" sizes="(max-width: 760px) 100vw, 730px" width="4284" height="5712" alt="Des membres d’Agora Dau devant la devanture du bar Les Sans-Culottes" loading="lazy" decoding="async">
-</picture>
-
-
-          </figure>
+          </div>
         </div>
-        <div class="stage-orbit" aria-hidden="true"></div>
-      </div>
-      <div class="stage-caption">
-        <p data-stage-caption>Dans le journal · Ils ont volé la nuit</p>
-        <button type="button" data-stage-rotation hidden aria-label="Mettre les images en pause"><i aria-hidden="true"></i></button>
-      </div>
-    </div>
-    <div class="stage-console">
-      <nav class="wrap stage-links" data-stage-fallback aria-label="Explorer Agora Dau">
-        <a href="journal/index.html">Lire le journal</a><a href="ecouter/index.html">Écouter Ago’radio</a><a href="association/index.html#rejoindre">Participer</a>
-      </nav>
-      <div class="wrap stage-controls" data-stage-controls hidden>
-        <div class="stage-keys" role="group" aria-label="Aperçus du média">
-          <button type="button" data-stage-key="lire" aria-pressed="true" data-caption="Dans le journal · Ils ont volé la nuit" data-href="journal/index.html" data-link="Ouvrir le journal">Le tableau</button>
-          <button type="button" data-stage-key="ecouter" aria-pressed="false" data-caption="Agora Dau en soirée" data-href="#podcast" data-link="Écouter l’épisode">À l’écoute</button>
-          <button type="button" data-stage-key="participer" aria-pressed="false" data-caption="L’équipe devant Les Sans-Culottes" data-href="association/index.html#rejoindre" data-link="Rejoindre l’asso">L’équipe</button>
-        </div>
-        <a class="stage-action" data-stage-action href="journal/index.html"><span data-stage-action-text>Ouvrir le journal</span></a>
-      </div>
+        <figcaption class="stage-index">
+          <a class="stage-action" href="analyses/ils-ont-vole-la-nuit/index.html">Ils ont volé la nuit</a>
+          <span>Joseph Wright of Derby, vers 1782–83</span>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
@@ -345,8 +309,7 @@
       <div class="life-copy">
         <h2 id="asso-titre">Qui tient <br>le micro&nbsp;?</h2>
         <p>Agora Dau est un tout jeune média étudiant, indépendant. Notre but : rendre la parole aux étudiants, sans filtre ni langue de bois — à travers des podcasts, des micros-trottoirs, des débats et des analyses.</p>
-        <a class="ink-button" id="bureau" href="association/index.html#bureau"><span>Rencontrer l’équipe</span></a>
-        <a class="simple-link" href="charte/index.html">La charte anti-IA</a>
+        <ul class="home-text-links"><li><a id="bureau" href="association/index.html#bureau">Rencontrer l’équipe</a></li><li><a href="charte/index.html">Lire la charte anti-IA</a></li></ul>
       </div>
     </div>
   </section>
@@ -403,12 +366,12 @@
       <div>
         <h2 id="participation-titre">Un sujet en tête&nbsp;?</h2>
         <p>Une question qui mérite un micro-trottoir, une idée de débat ou de podcast ? Envoie-nous tout — les meilleures idées deviendront nos prochains contenus.</p>
-        <div class="join-links"><a class="ink-button" href="app/index.html#/proposer"><span>Proposer un sujet</span></a><a class="simple-link" href="https://www.instagram.com/agora_dau/">Écrire sur Instagram</a></div>
+        <ul class="home-text-links"><li><a href="app/index.html#/proposer">Proposer un sujet</a></li><li><a href="https://www.instagram.com/agora_dau/">Écrire sur Instagram</a></li></ul>
       </div>
       <div id="rejoindre">
         <h2>Les prochaines parutions</h2>
         <p>Inscris-toi à la newsletter pour recevoir les derniers articles.</p>
-        <div class="join-links"><a class="ink-button" href="newsletter/index.html"><span>Recevoir la newsletter</span></a><a class="simple-link" href="association/index.html#rejoindre">Rejoindre l’asso</a></div>
+        <ul class="home-text-links"><li><a href="newsletter/index.html">Recevoir la newsletter</a></li><li><a href="association/index.html#rejoindre">Rejoindre l’asso</a></li></ul>
       </div>
     </div>
   </section>
