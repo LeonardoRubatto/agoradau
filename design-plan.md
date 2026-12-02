@@ -49,7 +49,7 @@ Archivo Black pour la voix du premier écran, Barlow Condensed pour l’édition
 Crème #F0EDE6 et encre #0A0A0A fournis. Rouge #FF3B30 pour les accents et la signalétique. Texte rouge dérivé à 28° OKLCH. La photo de soirée garde le bleu des néons. Une ombre locale donne le contraste au texte posé sur la photographie.
 
 ## Motion
-160ms et 240ms pour les interactions, 360ms pour la galerie. Le tableau d’ouverture est fixe. Révélation des images sous la ligne de flottaison en 480ms, instantanée en mouvement réduit. Easing cubic-bezier(.22, 1, .36, 1). La lecture audio reste déclenchée au clic.
+160ms et 240ms pour les interactions, 360ms pour la galerie. Le tableau ouvre le défilement automatique du hero toutes les 7 secondes sur ordinateur et téléphone. Le masque ovale ou la coupe horizontale s’ouvre en 560ms. L’image permet de figer ou de relancer le défilement, désactivé au départ en mouvement réduit. Révélation des images sous la ligne de flottaison en 480ms, instantanée en mouvement réduit. Easing cubic-bezier(.22, 1, .36, 1). La lecture audio reste déclenchée au clic.
 Grid: 4, 8, 12, 16, 20, 24, 32, 40, 48, 56, 64, 80, 96, 120.
 
 ## Items

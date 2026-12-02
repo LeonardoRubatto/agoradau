@@ -5,6 +5,76 @@
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
   const easing = "cubic-bezier(.22,1,.36,1)";
 
+  const hero = one("[data-hero-slideshow]");
+  if (hero) {
+    const slides = all("[data-hero-slide]", hero);
+    const toggle = one("[data-hero-toggle]", hero);
+    const link = one(".stage-action", hero);
+    const credit = one("[data-hero-credit]", hero);
+    const compact = matchMedia("(max-width: 760px)");
+    let index = 0;
+    let playing = !reduced.matches;
+    let onScreen = true;
+    let timer;
+    let wipe;
+
+    function scheduleHero() {
+      clearTimeout(timer);
+      const label = playing ? "Figer le défilement des images" : "Relancer le défilement des images";
+      toggle.setAttribute("aria-label", label);
+      toggle.setAttribute("aria-pressed", String(!playing));
+      toggle.title = label;
+      if (!playing || !onScreen || document.hidden || document.activeElement === link) return;
+      const next = (index + 1) % slides.length;
+      one("img", slides[next]).loading = "eager";
+      timer = setTimeout(() => {
+        const previous = slides[index];
+        index = next;
+        const slide = slides[index];
+        slide.hidden = false;
+        previous.setAttribute("aria-hidden", "true");
+        slide.removeAttribute("aria-hidden");
+        link.textContent = slide.dataset.title;
+        link.href = slide.dataset.href;
+        credit.textContent = slide.dataset.credit;
+        if (!reduced.matches && slide.animate) {
+          previous.style.zIndex = "";
+          slide.style.zIndex = "2";
+          wipe = slide.animate(compact.matches ? [
+            { clipPath: "inset(0 100% 0 0)" },
+            { clipPath: "inset(0)" }
+          ] : [
+            { clipPath: "ellipse(0% 0% at 69% 50%)" },
+            { clipPath: "ellipse(115% 110% at 69% 50%)" }
+          ], { duration: 560, easing });
+          wipe.onfinish = () => { previous.hidden = true; };
+        } else previous.hidden = true;
+        scheduleHero();
+      }, 7000);
+    }
+
+    toggle.addEventListener("click", () => { playing = !playing; scheduleHero(); });
+    link.addEventListener("focus", scheduleHero);
+    link.addEventListener("blur", () => queueMicrotask(scheduleHero));
+    reduced.addEventListener("change", (event) => {
+      if (event.matches) {
+        playing = false;
+        wipe?.cancel();
+        slides.forEach((slide, position) => { slide.hidden = position !== index; });
+      }
+      scheduleHero();
+    });
+    document.addEventListener("visibilitychange", scheduleHero);
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(([entry]) => {
+        onScreen = entry.isIntersecting;
+        scheduleHero();
+      }).observe(toggle);
+    }
+    toggle.hidden = false;
+    scheduleHero();
+  }
+
   // Hover Grid, ouverture directionnelle de l’affiche par survol ou focus.
   const edition = one("[data-edition]");
   if (edition) {

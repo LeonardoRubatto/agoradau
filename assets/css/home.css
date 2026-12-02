@@ -55,6 +55,18 @@
 }
 .stage-oval picture, .stage-oval img { width: 100%; height: 100%; }
 .stage-oval img { object-fit: cover; object-position: 50% 53%; }
+.stage-slide, .stage-image-toggle { position: absolute; inset: 0; }
+.stage-image-toggle {
+  width: 100%;
+  height: 100%;
+  z-index: 4;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  pointer-events: auto;
+}
+.stage-image-toggle:focus-visible { outline-offset: -6px; }
+.stage-media:focus-within { outline: 2px solid currentColor; outline-offset: 3px; }
 .stage-index {
   position: absolute;
   inset: auto 1% .5rem auto;

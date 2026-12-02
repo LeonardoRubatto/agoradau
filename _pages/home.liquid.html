@@ -21,15 +21,24 @@ body_class: home
         <h1 id="intro-titre"><span>À vous</span> <span>la parole</span></h1>
         <p class="station-copy">Analyses, entretiens, micros‑trottoirs et débats. Les étudiants prennent le micro.</p>
       </div>
-      <figure class="stage-figure">
+      <figure class="stage-figure" data-hero-slideshow>
         <div class="stage-media">
           <div class="stage-oval">
-            {% include picture.html path="/analyse-nuit-filature-wright.jpg" alt="Un nuage éclairé par la lune au-dessus d’une filature, dans une peinture de Joseph Wright of Derby" sizes="(max-width: 760px) 100vw, 730px" eager=true %}
+            <div class="stage-slide" data-hero-slide data-title="{{ night_title | escape }}" data-href="{{ night_path }}" data-credit="Joseph Wright of Derby, vers 1782–83">
+              {% include picture.html path="/analyse-nuit-filature-wright.jpg" alt="Un nuage éclairé par la lune au-dessus d’une filature, dans une peinture de Joseph Wright of Derby" sizes="(max-width: 760px) 100vw, 730px" eager=true %}
+            </div>
+            <div class="stage-slide" data-hero-slide data-title="Écouter Ago’radio" data-href="{% if episode %}#podcast{% else %}ecouter/index.html{% endif %}" data-credit="Agora Dau en soirée" hidden>
+              {% include picture.html path="/assets/photos/soiree-bleue.jpg" alt="Trois membres d’Agora Dau sous les néons bleus d’une soirée" sizes="(max-width: 760px) 100vw, 730px" %}
+            </div>
+            <div class="stage-slide" data-hero-slide data-title="Voir l’association" data-href="association/index.html" data-credit="L’équipe devant Les Sans-Culottes" hidden>
+              {% include picture.html path="/assets/photos/sans-culottes.jpg" alt="Des membres d’Agora Dau devant la devanture du bar Les Sans-Culottes" sizes="(max-width: 760px) 100vw, 730px" %}
+            </div>
+            <button type="button" class="stage-image-toggle" data-hero-toggle hidden aria-label="Figer le défilement des images"></button>
           </div>
         </div>
         <figcaption class="stage-index">
           <a class="stage-action" href="{{ night_path }}">{{ night_title | escape }}</a>
-          <span>Joseph Wright of Derby, vers 1782–83</span>
+          <span data-hero-credit>Joseph Wright of Derby, vers 1782–83</span>
         </figcaption>
       </figure>
     </div>
